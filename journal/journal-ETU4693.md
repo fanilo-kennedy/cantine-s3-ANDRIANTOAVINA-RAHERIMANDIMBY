@@ -1,0 +1,26 @@
+# Journal de travail : ETU4937
+
+> Copiez ce fichier dans `journal/` sous le nom `journal-ETU<numéro>.md` (avec votre numéro d'étudiant), puis remplissez-le au fil du travail.
+
+- **Nom et prénom** : RAHERIMNDIMBY Jonathan Joseph
+- **Numéro d'étudiant** : ETU4693
+- **Rôle dans le binôme** : A
+- **Dépôt** : https://github.com/fanilo-kennedy/cantine-s3-ANDRIANTOAVINA-RAHERIMANDIMBY
+- **Binôme** : ANDRIANTOAVINA Fanilo Kennedy | ETU4937 | A
+
+## Journal des tâches
+
+Une ligne par tâche (ou par correction importante).
+| Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
+|---|---|---|---|---|
+| | | | | |
+| | | | | |
+| | | | | |
+
+## Difficultés rencontrées
+
+(Un problème, la cause trouvée, la solution.)
+
+## Apprentissages
+
+(Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
