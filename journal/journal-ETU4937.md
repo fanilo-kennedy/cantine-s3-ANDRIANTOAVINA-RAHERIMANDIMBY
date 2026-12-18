@@ -13,7 +13,7 @@
 Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
+| 18/12/2026 | T1 | `Tâche n1 fini ETU4937 ` | |ETU4693 , pas de remarque |
 | | | | | |
 | | | | | |
 

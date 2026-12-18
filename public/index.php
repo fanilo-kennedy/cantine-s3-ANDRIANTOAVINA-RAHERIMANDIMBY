@@ -23,5 +23,49 @@ Flight::route('GET /', function () {
 });
 
 // Vos routes sont à ajouter ici, avant Flight::start() (voir ENONCE.md).
+Flight::route('POST /reserver' , function(){
+    $pdo = Database::connexion();   // connexion à la base
+    $d = Flight::request()->data->getData();    // Phase de lecture du formulaire
+    $client   = (string) ($d['client'] ?? '');
+    $menu     = (string) ($d['menu'] ?? '');
+    $couverts = (string) ($d['couverts'] ?? '');
+    $debut    = (string) ($d['date_debut'] ?? '');
+    $fin      = (string) ($d['date_fin'] ?? '');
+    $dateJour = (string) ($d['date_jour'] ?? '2026-03-02');
+    $erreur = null;
+
+    if ($erreur === null) {
+        $stmt = $pdo->prepare(
+            "INSERT INTO reservations
+             (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation)
+             VALUES (:client, :menu, :couverts, :debut, :fin, 0, 'confirmee', :jour)"
+        );
+        $stmt->execute([
+            ':client'   => trim($client),
+            ':menu'     => $menu,
+            ':couverts' => (int) $couverts,
+            ':debut'    => $debut,
+            ':fin'      => $fin,
+            ':jour'     => $dateJour,
+        ]);
+        $message = 'Réservation enregistrée. Montant : 0 Ar.';
+        $type = 'succes';
+        $saisie = [];
+    } else {
+        $message = $erreur;
+        $type = 'erreur';
+        $saisie = ['client' => $client, 'menu' => $menu, 'couverts' => $couverts,
+                   'date_debut' => $debut, 'date_fin' => $fin];
+    }
+
+    Flight::render('accueil', [
+        'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+        'menus'        => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+        'message'      => $message,
+        'type'         => $type,
+        'saisie'       => $saisie,
+        'dateJour'     => $dateJour,
+    ]);
+});
 
 Flight::start();
