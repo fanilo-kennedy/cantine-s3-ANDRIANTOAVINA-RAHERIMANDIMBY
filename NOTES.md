@@ -4,8 +4,8 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Etudiant A | ANDRIANTOAVINA Fanilo Kennedy| ETU4937 | fanilo-kennedy |
+| Étudiant B | RAHERIMANDIMBY Jonathan | ETU4937 | jonathanRahery |
 
 Adresse du dépôt public : 
 
