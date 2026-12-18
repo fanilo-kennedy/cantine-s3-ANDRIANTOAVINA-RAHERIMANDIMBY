@@ -12,8 +12,8 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
-| 2 | | | | | | |
+| 1 | 15:43 | Claude | comment structurer le code afin de séparer les fonctions, du route | gardée | les fonctions de R1 R2 sont faites pour être placées dans un modèle | |
+| 2 | 15 : 55 | Claude | Faire la fonction R2 | | tester avec des champs dans le formulaire | |
 
 ## Bilan personnel
 
