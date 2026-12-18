@@ -88,9 +88,10 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Les contrôles du navigateur servent surtout à faciliter la saisie pour l'utilisateur. Mais on ne peut pas totalement leur faire confiance, parce qu'ils peuvent être contournés. Il faut donc refaire les vérifications en PHP, côté serveur, pour être sûr que les données reçues sont correctes avant de les enregistrer
+2. Dans notre code, c'est la condition WHERE statut = 'confirmee' dans la requête SQL qui s'en occupe. Elle permet de ne compter que les réservations confirmées. Si on oublie cette condition, même les réservations annulées vont prendre de la place dans le calcul. Du coup, Mme Hanta pourrait croire qu'il n'y a plus de places alors qu'en réalité, certaines sont déjà libérée
+
+3. C'est surtout pour éviter d'avoir plusieurs messages d'erreur en même temps et pour savoir quelle erreur traiter en premier. Par exemple, si une personne choisit une date trop proche et demande aussi trop de couverts, le système vérifie d'abord R3. Il affiche donc l'erreur sur le délai avant même de vérifier la disponibilité avec R4
 
 ### Niveau 2
 

@@ -13,7 +13,7 @@ Une ligne par demande.
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
 | 1 |18/12/2026 |ChatGPT |Obtenir de l'aide pour sécuriser la validation des dates et identifier l'emplacement de R3 dans la route POST|Suggestions adaptées au code existant | Tests avec PHP en ligne de commande et depuis le formulaire|b00f8d5  |
-| 2 |18/12/2026 |ChatGPT |	Aide à comprendre la requête SQL et la vérification de disponibilité des couverts. |Modifiée et adaptée à la structure du projet. |Exécution des 7 jeux d'essai N1-18 à N1-24 : tous OK | |
+| 2 |18/12/2026 |ChatGPT |	Aide à comprendre la requête SQL et la vérification de disponibilité des couverts. |Modifiée et adaptée à la structure du projet. |Exécution des 7 jeux d'essai N1-18 à N1-24 : tous OK |7a2cc2e |
 
 ## Bilan personnel
 
