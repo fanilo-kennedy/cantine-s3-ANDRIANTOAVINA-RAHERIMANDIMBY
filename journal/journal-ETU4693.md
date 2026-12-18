@@ -13,9 +13,9 @@
 Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-|18-12-2026 |T3 - R3|b00f8d5  |Tests personnels : délai respecté, délai insuffisant, dates invalides | |
-|18-12-2026 |T3 - R4| |N1-18, N1-19, N1-20, N1-21, N1-22, N1-23, N1-24 | |
-| | | | | |
+|18-12-2026 |T3 - R3|b00f8d5  |Tests personnels : délai respecté, délai insuffisant, dates invalides | ca marche bien|
+|18-12-2026 |T3 - R4| |N1-18, N1-19, N1-20, N1-21, N1-22, N1-23, N1-24 |parfait  |
+
 
 ## Difficultés rencontrées
 
