@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\ValidationReservation;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -33,6 +34,10 @@ Flight::route('POST /reserver' , function(){
     $fin      = (string) ($d['date_fin'] ?? '');
     $dateJour = (string) ($d['date_jour'] ?? '2026-03-02');
     $erreur = null;
+
+    if (!ValidationReservation::verifierDelai($debut, $dateJour)) {
+        $erreur = 'La réservation doit commencer au moins 2 jours après la date du jour.';
+    }
 
     if ($erreur === null) {
         $stmt = $pdo->prepare(

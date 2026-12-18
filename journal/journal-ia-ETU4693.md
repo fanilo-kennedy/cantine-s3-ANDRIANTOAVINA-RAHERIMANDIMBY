@@ -12,7 +12,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | | | | | |
+| 1 |18/12/2026 |ChatGPT |Obtenir de l'aide pour sécuriser la validation des dates et identifier l'emplacement de R3 dans la route POST|Suggestions adaptées au code existant | Tests avec PHP en ligne de commande et depuis le formulaire| |
 | 2 | | | | | | |
 
 ## Bilan personnel
