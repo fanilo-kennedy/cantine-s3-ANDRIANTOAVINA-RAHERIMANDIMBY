@@ -43,7 +43,19 @@ Flight::route('POST /reserver' , function(){
     }
 
     if (!ValidationReservation::verifierDelai($debut, $dateJour)) {
-        $erreur = 'La réservation doit commencer au moins 2 jours après la date du jour.';
+            $erreur = 'R3:La réservation doit commencer au moins 2 jours après la date du jour.';
+        }
+
+        if (
+        $erreur === null &&
+        !ValidationReservation::verifierDisponibilite(
+            $pdo,
+            $debut,
+            $fin,
+            (int) $couverts
+        )
+    ) {
+        $erreur = 'R4:La capacité maximale de 120 couverts est dépassée pour au moins un jour.';
     }
 
     if ($erreur === null) {
