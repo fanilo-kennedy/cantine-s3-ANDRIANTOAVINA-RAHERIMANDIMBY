@@ -13,8 +13,8 @@
 Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 18/12/2026 | T1 | ` a5ddeb9bee260ff96cdf591dd0dc980800713789 ` | |ETU4693 , pas de remarque |
-| | | | | |
+| 15:15 | T1 | ` a5ddeb9bee260ff96cdf591dd0dc980800713789 ` | |ETU4693 , pas de remarque |
+| 15:57 | T2 | ` 7086b0db2519792706866f141861a975b8c29344`|  | ETU4693, no remark|
 | | | | | |
 
 ## Difficultés rencontrées
